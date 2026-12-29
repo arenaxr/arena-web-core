@@ -27,7 +27,7 @@
     "comlink": "4.4.2",
     "he": "2.0.0",
     "linkify-html": "4.3.3",
-    "linkifyjs": "4.3.3",
+    "linkifyjs": "4.4.0",
     "mqtt-pattern": "2.1.1",
     "msgpackr": "2.1.4",
     "notiflix": "3.3.0",
